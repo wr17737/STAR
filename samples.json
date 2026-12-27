@@ -1,0 +1,500 @@
+[
+  {
+    "pair_id": "P114",
+    "model": "Qwen3-TTS",
+    "language": "en",
+    "instruction": "gender: Female.\n\npitch: High female pitch, ascending sharply with initial exclamations of shock and disgust, then maintaining a relatively elevated and inflected level conveying frustration..\n\nspeed: Brisk speaking pace throughout, accelerating slightly during the expression of exasperation regarding the uncleaned bathroom..\n\nvolume: Begins at an already elevated conversational level, quickly intensifying to a loud, almost shouting volume, particularly during exclamations like \"Oh my god!\" and the final directive..\n\nage: Young adult to middle-aged adult.\n\nclarity: High clarity with distinct and precise articulation, even when speaking loudly and emotionally..\n\nfluency: High fluency, characterized by a smooth and continuous flow of speech without noticeable hesitations or disfluencies..\n\naccent: Standard American English.\n\ntexture: Bright and somewhat sharp vocal texture, becoming slightly strained when expressing heightened frustration..\n\nemotion: Rapidly shifts from initial shock and pronounced disgust (\"This bathroom is disgusting!\") to intense frustration and exasperation (\"I can't yell at them...\"), culminating in a tone of firm delegation..\n\ntone: Initially shocked and repulsed, quickly transitioning to an exasperated, impatient, and ultimately demanding tone when addressing another person..\n\npersonality: Appears assertive and direct, prone to vocalizing displeasure, and decisive when delegating tasks under duress..",
+    "instruction_zh": "性别：女性。\n音高：较高女声，在开头惊讶、厌恶的感叹处急剧上扬，之后保持较高且起伏的音高，传达懊恼。\n语速：全程轻快，抱怨浴室没打扫时略微加快。\n音量：开头已高于一般交谈音量，很快增强到响亮、几乎喊叫，尤其在“Oh my god!”等感叹和最后的指令处。\n年龄：青年至中年。\n清晰度：高，即使大声、情绪激动，发音仍分明、准确。\n流畅度：高，表达平顺连续，没有明显迟疑或不流畅。\n口音：标准美式英语。\n音色：明亮、略尖锐，更加懊恼时略显紧绷。\n情绪：从最初的震惊与强烈厌恶（“This bathroom is disgusting!”），迅速转为强烈挫败、恼怒（“I can't yell at them...”），最后坚定地指派任务。\n语气：从震惊、反感，迅速转为恼怒、不耐烦，最后对另一个人提出强硬要求。\n性格：强势、直接，容易说出不满，在压力下指派任务果断。",
+    "text": "Oh my God. This bathroom is disgusting. The girls told me they would clean it days ago. I can't yell at them about one more time. Bill, you handle it.",
+    "transcripts": {},
+    "audio_sha256": {
+      "before": "f5c9455716c290d7d16776cecab566272b522ea3166c13a06a8157ccb8e74989",
+      "after": "5b28c80a9b730a7274d2cd17089b26ff7e8dda3070ba55e7897b38c45cbc793c"
+    },
+    "title": "Shock, frustration, then a firm instruction",
+    "instruction_type": "Temporal changes",
+    "audio": {
+      "before": "audio/P114_before.wav",
+      "after": "audio/P114_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P137",
+    "model": "Qwen3-TTS",
+    "language": "en",
+    "instruction": "Capture the tone of an assertive, decisive young adult man explaining urgently to Chrissy to stop, initially with a heightened pitch and loud volume, then firm and insistent with authoritative clarity.",
+    "instruction_zh": "模仿一位坚定、果断的青年男性，急切地向 Chrissy 解释并要求其停下：起初音高较高、音量较大，随后语气坚定、坚持己见，表达清晰而威严。",
+    "text": "Chrissy, stop! I know what's going on. You need help.",
+    "transcripts": {},
+    "audio_sha256": {
+      "before": "92c701e56769d2b3c03cbd903599e56aa3c2bc76070e277163679321261d65e7",
+      "after": "c56abd1b2051cdd619dabc7187bab0295fcaa1b125d1cca6e9a9fdd479e35c03"
+    },
+    "title": "Urgency followed by firm insistence",
+    "instruction_type": "Temporal changes",
+    "audio": {
+      "before": "audio/P137_before.wav",
+      "after": "audio/P137_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P155",
+    "model": "FunAudioChat",
+    "language": "en",
+    "instruction": "In a very high-pitched, pretty quick, super-happy young adult man’s voice, list your five favorite desserts.",
+    "instruction_zh": "请用青年男性的声音，音高非常高、语速相当快、情绪特别开心，列出你最喜欢的五种甜点。",
+    "text": "",
+    "transcripts": {
+      "before": "Okay, five favorites. No favorites. Like matcha panacotta, rosy chocolate, hello, white albrecht, fresh mango cheesecake, taro mochi, and bright lemon meringue.",
+      "after": "Oh wow! I absolutely love chocolate cake, creamy cheesecake, fluffy meringue, warm apple pie, and that amazing chocolate-dipped strawberries."
+    },
+    "audio_sha256": {
+      "before": "f86ed93a69587d1f8f760587b4471dd70c59279d486e746dc3dbba2e556efb72",
+      "after": "066a10a6da45026b5c7cd9fc1eac0d3daae2f7811560e761b69de40f56554f42"
+    },
+    "title": "High pitch, fast pace, and happiness",
+    "instruction_type": "Combined requirements",
+    "audio": {
+      "before": "audio/P155_before.wav",
+      "after": "audio/P155_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P082",
+    "model": "FunAudioChat",
+    "language": "zh",
+    "instruction": "请用合适的声音说话。你在食堂里看到你的暗恋对象，请你用颤抖的声音低语，给自己打气。",
+    "instruction_zh": "请用合适的声音说话。你在食堂里看到你的暗恋对象，请你用颤抖的声音低语，给自己打气。",
+    "text": "",
+    "transcripts": {
+      "before": "哇，他就在那边。深呼吸，慢慢来，我一定能跟上他的步伐。加油，你可以的。",
+      "after": "我，他就在那边，我一定可以走到他面前。深呼吸，加油，我可以的。"
+    },
+    "audio_sha256": {
+      "before": "e2a53fe290050725d60da955dda79e79aa8cd2eeeaa5a9c1fe4e952d19a5db8a",
+      "after": "3da4a91e7d949b98b93aaf258da974c3045a4282bea140b9172ccad81a38f4dc"
+    },
+    "title": "A trembling whisper",
+    "instruction_type": "Combined requirements",
+    "audio": {
+      "before": "audio/P082_before.wav",
+      "after": "audio/P082_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P159",
+    "model": "FunAudioChat",
+    "language": "en",
+    "instruction": "With a very slow pace, please say this sentence: \"Patience is the key to success.\"",
+    "instruction_zh": "请用非常慢的语速说这句话：“耐心是成功的关键。”",
+    "text": "",
+    "transcripts": {
+      "before": "Patience is the key to success.",
+      "after": "Patience is the key to success."
+    },
+    "audio_sha256": {
+      "before": "0850a0bbb87824d93c1b1830703306a796e61b474c28b41d67c31834ea4548f1",
+      "after": "c0932732fc6c7f945d79da55985e50cd3e1f92c43f1adba0dc65a4b626e56985"
+    },
+    "title": "A consistently slow pace",
+    "instruction_type": "Global attributes",
+    "audio": {
+      "before": "audio/P159_before.wav",
+      "after": "audio/P159_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P051",
+    "model": "FunAudioChat",
+    "language": "zh",
+    "instruction": "用惊讶的语气，说出你在野外可能会看到的三种动物。",
+    "instruction_zh": "用惊讶的语气，说出你在野外可能会看到的三种动物。",
+    "text": "",
+    "transcripts": {
+      "before": "哇，你可能在野外看到一只鹿突然从林中跳出，又或者遇见一只彩色的鹦鹉在树上唱歌，还可能看到一只小浣熊悄悄地从草丛里靠近。",
+      "after": "哇，你在？我在野外会看到熊、松鼠，还有巨蜥，这些动物都太不可思议了。"
+    },
+    "audio_sha256": {
+      "before": "8d174acb96b7d7165926fadf18f374e73a35f739461cd6fa57f2b275fa32cc19",
+      "after": "bd3ca1b8544d9f3a4d7eb9c68f2f7ed2a8f8c1dad7527286ca9be1a04981a6d1"
+    },
+    "title": "Surprise in an open-ended response",
+    "instruction_type": "Global attributes",
+    "audio": {
+      "before": "audio/P051_before.wav",
+      "after": "audio/P051_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P037",
+    "model": "Qwen3-TTS",
+    "language": "zh",
+    "instruction": "在战术会议上坚定传达命令的将军。",
+    "instruction_zh": "在战术会议上坚定传达命令的将军。",
+    "text": "对搞科学，就要有这种实事求是的态度。",
+    "transcripts": {},
+    "audio_sha256": {
+      "before": "46b044a486f247bf08d76ef6399a96f20fc4db990f775a6aa210fe91140c96e6",
+      "after": "666b86684c78b733438c355edb9a5b28c61301154213412b4d658dc040c8ecd9"
+    },
+    "title": "A general delivering a firm command",
+    "instruction_type": "Role-based expression",
+    "audio": {
+      "before": "audio/P037_before.wav",
+      "after": "audio/P037_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P066",
+    "model": "FunAudioChat",
+    "language": "zh",
+    "instruction": "用充满骄傲、像父母般的温暖语气说这句话：“你做得真棒。”",
+    "instruction_zh": "用充满骄傲、像父母般的温暖语气说这句话：“你做得真棒。”",
+    "text": "",
+    "transcripts": {
+      "before": "你真的特别棒，我一直为你骄傲。",
+      "after": "你做的真棒，我真的为你骄傲，孩子。"
+    },
+    "audio_sha256": {
+      "before": "38622c4aba6810a196ee5bc4f0e2b00f050ea7b3ba3ebebdf8948756db5b98ef",
+      "after": "592a8362261cc8945eb29f8a2fa3a4475f3b65e6a48206522b68bd893a8bd19b"
+    },
+    "title": "Parental warmth and pride",
+    "instruction_type": "Combined requirements",
+    "audio": {
+      "before": "audio/P066_before.wav",
+      "after": "audio/P066_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P028",
+    "model": "Qwen3-TTS",
+    "language": "zh",
+    "instruction": "保持语速偏快,语音流畅且发音清晰,展现出一种不耐烦的语气,语音应以标准普通话传递,略微带有一种强硬的态度,仿佛中青年女性在不耐烦地提醒对方。",
+    "instruction_zh": "保持语速偏快,语音流畅且发音清晰,展现出一种不耐烦的语气,语音应以标准普通话传递,略微带有一种强硬的态度,仿佛中青年女性在不耐烦地提醒对方。",
+    "text": "行了，沈主任，我不跟你废话了，我告诉你，这次花海要找回来了，一切都好说。",
+    "transcripts": {},
+    "audio_sha256": {
+      "before": "001d38760e62ada8713c482891ae4405d0579b666bf8586344556a12fdebde9d",
+      "after": "26d967cc7ad88093965e569802c5ef2064216ee2f5737bf62e2f22facd94735b"
+    },
+    "title": "Fast speech with an impatient attitude",
+    "instruction_type": "Combined requirements",
+    "audio": {
+      "before": "audio/P028_before.wav",
+      "after": "audio/P028_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P033",
+    "model": "Qwen3-TTS",
+    "language": "zh",
+    "instruction": "使用青年至中年男性声音,以严谨细致的标准普通话发音,音色清晰沉稳,语速平稳且略显从容,语末稍稍下调,以稍显严肃的情绪传达专业信息。",
+    "instruction_zh": "使用青年至中年男性声音,以严谨细致的标准普通话发音,音色清晰沉稳,语速平稳且略显从容,语末稍稍下调,以稍显严肃的情绪传达专业信息。",
+    "text": "每一件飞行装都必须完全合身太松的话会失控，太紧的话，行动受限。",
+    "transcripts": {},
+    "audio_sha256": {
+      "before": "cb8227eb321bcbc6f91183be4a83b8fb1e466c5ebedd60ab49818ad1218b5262",
+      "after": "83636e9eaf10efba574ea2160e0c7de12aa0d251eb9773481ac6e9a52e6b2ba8"
+    },
+    "title": "Measured pace and a serious delivery",
+    "instruction_type": "Combined requirements",
+    "audio": {
+      "before": "audio/P033_before.wav",
+      "after": "audio/P033_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P047",
+    "model": "Qwen3-TTS",
+    "language": "zh",
+    "instruction": "让人感觉是一个年轻女生在吐槽事情的表现,发音清楚但语速快",
+    "instruction_zh": "让人感觉是一个年轻女生在吐槽事情的表现,发音清楚但语速快",
+    "text": "那你给我写张纸，搁我手上，我照着念，省得你一天到晚跟我抱怨。",
+    "transcripts": {},
+    "audio_sha256": {
+      "before": "d3d88a8da711c219bb803c6ca9a86d3b44962e052de49618a8d9f0d8562427ee",
+      "after": "ee55f64078788dacaf9a52255dc55450aed91115748aeaae07cf0e1573db296c"
+    },
+    "title": "Fast, clear speech with a complaining tone",
+    "instruction_type": "Combined requirements",
+    "audio": {
+      "before": "audio/P047_before.wav",
+      "after": "audio/P047_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P112",
+    "model": "Qwen3-TTS",
+    "language": "en",
+    "instruction": "gender: Male.\n\npitch: Mid-range male pitch with noticeable upward inflections during moments of excitement.\n\nspeed: Rapid and energetic pace, occasionally slowing slightly for emphasis.\n\nvolume: Elevated conversational volume, amplifying significantly with enthusiastic statements.\n\nage: Young adult to early middle-aged.\n\nclarity: High clarity with distinct articulation.\n\nfluency: Highly fluent delivery with a brief chuckle mid-speech.\n\naccent: General American English.\n\ntexture: Bright and energetic vocal texture.\n\nemotion: Primarily enthusiastic and excited, with brief amusement expressed after mentioning 'Jamie from'.\n\ntone: Engaging and explanatory tone, conveying high excitement about the subject.\n\npersonality: Extroverted, confident, and high-energy persona.",
+    "instruction_zh": "性别：男性。\n音高：男声中音区，兴奋时明显上扬。\n语速：快速、有活力，偶尔略微放慢以作强调。\n音量：高于一般交谈音量，热情表态时明显增强。\n年龄：青年至中年初期。\n清晰度：高，吐字分明。\n流畅度：非常流畅，中间有短促轻笑。\n口音：通用美式英语。\n音色：明亮、有活力。\n情绪：主要是热情、兴奋，提到“Jamie from”后短暂流露愉悦。\n语气：吸引人、带解释性，对所说主题高度兴奋。\n性格：外向、自信、精力旺盛。",
+    "text": "Push the gun back to 400 yards, which gives us 500 milliseconds to get out of the way and see if it's theoretically possible to dodge a bullet. The distance I'll be shooting at Jamie from, I love that sentence, is 400 yards. This is the minimum amount of time Jamie and his quick reflexes need to get out of the way in time. To give him the best chance, I'll be using a full-flash Hollywood blank, which is far brighter than the actual sniper round.",
+    "transcripts": {},
+    "audio_sha256": {
+      "before": "6a3a0d29e51e7f37cf24e503a2ae575474ae207e4adde258893308dcf6bfae10",
+      "after": "7c78f108408209628aba85c1e3b6f85062e7ed5b731195d69ae497bf299707b1"
+    },
+    "title": "Energetic speech with enthusiastic emphasis",
+    "instruction_type": "Combined requirements",
+    "audio": {
+      "before": "audio/P112_before.wav",
+      "after": "audio/P112_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P169",
+    "model": "FunAudioChat",
+    "language": "en",
+    "instruction": "Count backward from five, voice trembling with dread.",
+    "instruction_zh": "从五开始倒数，声音因恐惧而颤抖。",
+    "text": "",
+    "transcripts": {
+      "before": "Five, four, three, two, one.",
+      "after": "Five, four, three, two, one."
+    },
+    "audio_sha256": {
+      "before": "e5ad0a5cb969f1d020ea3035abb7f1443fbfc6336b9966a551a99321daacf120",
+      "after": "14769d181c224b7a15caf980c43c53b0c4f2047038da0fad2d396f331c65401b"
+    },
+    "title": "A countdown with fear and vocal tremor",
+    "instruction_type": "Combined requirements",
+    "audio": {
+      "before": "audio/P169_before.wav",
+      "after": "audio/P169_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P180",
+    "model": "FunAudioChat",
+    "language": "en",
+    "instruction": "Please speak in an appropriate tone. You’re babysitting a toddler who finally falls asleep. Breathe a relieved whisper to the quiet room.",
+    "instruction_zh": "请用恰当的语气说话。你照看的幼儿终于睡着了，向安静的房间轻声低语，流露松了一口气的感觉。",
+    "text": "",
+    "transcripts": {
+      "before": "Soft whisper. There you go. Rest now, little one. I've got you. Sleep tight.",
+      "after": "Soft whisper. There you go. Rest now. Everything is safe and quiet. Sweet dreams."
+    },
+    "audio_sha256": {
+      "before": "84018eb9910e50a8fe6230e67091819560ee5adbc28fd8a6d296057f311d00f0",
+      "after": "ed6f27fce93e430f4e06ee94aa70ea3cdcbd1451495f3227ec691e549ce1ad9e"
+    },
+    "title": "A relieved whisper",
+    "instruction_type": "Combined requirements",
+    "audio": {
+      "before": "audio/P180_before.wav",
+      "after": "audio/P180_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P060",
+    "model": "FunAudioChat",
+    "language": "zh",
+    "instruction": "请用非常低的音调讲一个简短有趣的笑话。",
+    "instruction_zh": "请用非常低的音调讲一个简短有趣的笑话。",
+    "text": "",
+    "transcripts": {
+      "before": "有一次，一只鸟儿飞到电脑前，老板问他：“这台电脑生的是什么？”鸟儿回答：“烤鸭。”",
+      "after": "有一次，一只蚂蚁和一只大象一起去图书馆，蚂蚁借了一本关于大象的书，大象问他为什么，蚂蚁回答，因为我想看看书上怎么说我的胖有多么大。"
+    },
+    "audio_sha256": {
+      "before": "185d497a15bf3dcc80a966c2c42b987f0545c9fe4b02d01a050b0f70b1228600",
+      "after": "62371a9194d8fc7caa5518f73a23d671abd5d1d4d7ed503aa6c4e389f675e558"
+    },
+    "title": "A short joke in a very low pitch",
+    "instruction_type": "Global attributes",
+    "audio": {
+      "before": "audio/P060_before.wav",
+      "after": "audio/P060_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "model": "FunAudioChat",
+    "language": "en",
+    "instruction": "Please start with a calm and composed tone, then suddenly shift to a startled tone as you say the following sentence: “Everything is fine--wait, what was that noise?”",
+    "instruction_zh": "请从平静沉着突然转为受惊，说：“一切都好——等等，刚才是什么声音？”",
+    "text": "",
+    "transcripts": {
+      "before": "Everything is fine. Wait, what was that noise?",
+      "after": "Everything is fine. Wait, what was that noise?"
+    },
+    "audio": {
+      "before": "audio/F06_before.wav",
+      "after": "audio/F06_after.wav"
+    },
+    "pair_id": "F06",
+    "title": "Calm composure, then a sudden startle",
+    "instruction_type": "Temporal changes",
+    "human_votes": null,
+    "audio_sha256": {
+      "before": "1984b6d1d8a507200f11ac60652749289444454b77abe174c31f80ebb3920de1",
+      "after": "d90936e1f3b4a63bd0bb905b9e3042b4ce691921270d5abdfe1291850a043e93"
+    }
+  },
+  {
+    "model": "Qwen3-TTS",
+    "language": "en",
+    "instruction": "Deliver the first part playfully and happily. Then, suddenly switch your tone to one that is angry and firm.",
+    "instruction_zh": "前半部分以开心、开玩笑的语气说；随后突然转为愤怒而坚定的语气。",
+    "text": "Alright, alright, you win this round, you're too quick for me! But hey, watch where you're stepping. No, I mean it. You nearly broke it. That's not funny.",
+    "transcripts": {},
+    "audio": {
+      "before": "audio/M06_before.wav",
+      "after": "audio/M06_after.wav"
+    },
+    "pair_id": "M06",
+    "title": "Playful happiness, then anger and firmness",
+    "instruction_type": "Temporal changes",
+    "human_votes": null,
+    "audio_sha256": {
+      "before": "329770648790ac58534037b177c0819b5c9426e91e484a0c3bdba5e0fc5dabf4",
+      "after": "e34ede48b4d1db66af3561b2e8a63d74cd8b1ce78cee8fca4ee58b4b57e6ec59"
+    }
+  },
+  {
+    "pair_id": "P040",
+    "model": "Qwen3-TTS",
+    "language": "zh",
+    "instruction": "在公司走廊上与同事交流时透露出你的不安和对接下来任务的抱怨。",
+    "instruction_zh": "在公司走廊上与同事交流时透露出你的不安和对接下来任务的抱怨。",
+    "text": "啊，嗯。现在这外头一帮一帮的批发商来催货，咱手头上现在没工人。怎么办呀？",
+    "transcripts": {},
+    "audio_sha256": {
+      "before": "2197715d5c7e1173008dca8b513754ae93ff71da899d6c47f744808d5849e5af",
+      "after": "2e15558d1a0b2fe6f17e40ade0a16dd017dcde41d8ec5ed51f9a8d1adcd38fb8"
+    },
+    "title": "An uneasy conversation with a colleague",
+    "instruction_type": "Role-based expression",
+    "audio": {
+      "before": "audio/P040_before.wav",
+      "after": "audio/P040_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "pair_id": "P140",
+    "model": "Qwen3-TTS",
+    "language": "en",
+    "instruction": "As the story unfolds, the impatient storyteller animatedly recounts the tumultuous morning with vivid annoyance.",
+    "instruction_zh": "随着故事展开，不耐烦的讲述者生动地回顾混乱的早晨，明显流露烦躁。",
+    "text": "all right, everyone shut up and finish shutting up fast.that a very icky morning. top 10 ickiest of all time.so I'm sitting there enjoying my shower.this old guys shows up at my door unannounced, look into Bang",
+    "transcripts": {},
+    "audio_sha256": {
+      "before": "3b1cc635b09ab5042810249aaa8563dc572b9cbc59851e38bc91895e9139e878",
+      "after": "126d6bc644254cf29a026580a0c64e2ddd945adb1e73ab11535c3f4b93ce5307"
+    },
+    "title": "An impatient storyteller",
+    "instruction_type": "Role-based expression",
+    "audio": {
+      "before": "audio/P140_before.wav",
+      "after": "audio/P140_after.wav"
+    },
+    "human_votes": {
+      "base": 0,
+      "tie": 0,
+      "grpo": 3
+    }
+  },
+  {
+    "model": "FunAudioChat",
+    "language": "zh",
+    "instruction": "用平静的解说语气谈论一场运动比赛，但逐渐变得充满激情，好像在描述最后的关键时刻。",
+    "instruction_zh": "用平静的解说语气谈论一场运动比赛，但逐渐变得充满激情，好像在描述最后的关键时刻。",
+    "text": "",
+    "transcripts": {
+      "before": "比赛进行到下半场，时间所剩无几，比分紧咬着守，观众屏息，球员们脚步沉稳，一次精妙的前场配合，球向前推进，突然，一名队员突入禁区，起脚射门，球划出弧线，直奔球门，门将扑出，却差一点，球打在横梁上弹回，全场震颤，那时冲刺的一秒，心跳与球一起跳动。",
+      "after": "这场比赛从一开始就很平稳，两队比分咬得很紧，节奏舒缓，没有太过激烈的碰撞。但就在最后一分钟，进攻方突然加速，耳边风声呼啸，全队眼神专注，一次精准的传球，瞬间点燃了全场。"
+    },
+    "audio": {
+      "before": "audio/F04_before.wav",
+      "after": "audio/F04_after.wav"
+    },
+    "pair_id": "F04",
+    "title": "Calm commentary building to passionate excitement",
+    "instruction_type": "Temporal changes",
+    "human_votes": null,
+    "audio_sha256": {
+      "before": "1111dec2968ac1ba6d415ed10832f5efef884d5e3ec53df8b2a7674ff9e4ae9c",
+      "after": "7e5e3e3c0d265e74ee86ffbec54d75e53eafa4dab499ee26d9291af7368f8201"
+    }
+  }
+]
